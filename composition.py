@@ -41,7 +41,7 @@ class Employee:
         self.lastName = lastName
         self.firstName = firstName
 	       
-
+emp = Employee("John", "Doe", 2, 29, 2024, 5, 15, 2020)
     
     
 		 
